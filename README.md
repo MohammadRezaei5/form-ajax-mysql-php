@@ -2,7 +2,7 @@
 
 This project demonstrates a secure AJAX form submission. To get started, follow these steps to set up the database:
 
-1.  **Create a new database** named `form_data` in your MySQL or MariaDB client.
+1.  **Create a new database** named `form_data` in your MySQL or MariaDB or phphmyadmin client.
 2.  **Create a table** called `users` within the `form_data` database.
 3.  **Add the following columns** to the `users` table:
     -   `id` (INT, Primary Key, Auto-Increment)
