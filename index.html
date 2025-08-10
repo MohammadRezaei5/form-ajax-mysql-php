@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فرم ثبت نام کاربر</title>
+    <!-- font -->
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- css-file -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>فرم ثبت نام کاربر</h2>
+      <form id="userForm">
+        <div class="input-wrapper">
+          <label for="name"
+            >نام:
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="آرشام"
+              autocomplete="off"
+              required
+            />
+          </label>
+
+          <label for="email"
+            >ایمیل:
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="arsham12@gmail.com"
+              autocomplete="off"
+              required
+            />
+          </label>
+        </div>
+
+        <div class="submit-input-wrapper">
+          <input type="submit" value="ثبت اطلاعات" />
+        </div>
+      </form>
+    </div>
+
+    <div id="messageDiv" class="message"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
